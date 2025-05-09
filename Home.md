@@ -1,4 +1,4 @@
-**# Research Expeditions**
+# **Research Expeditions**
 Current Wiki version 1.0<br>
 **About this documentation:** This wiki is intended to document the recommended  [Wikidata properties](https://www.wikidata.org/wiki/Wikidata:List_of_properties) to used in the proposed Wikidata schema to describe research expeditions and give guidance on how those properties may be used in practice. This wiki content will be modified, improved and extended over time. 
 
