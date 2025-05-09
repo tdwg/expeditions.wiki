@@ -2,7 +2,7 @@
 Current Wiki version 1.0<br>
 **About this documentation:** This wiki is intended to document the recommended  [Wikidata properties](https://www.wikidata.org/wiki/Wikidata:List_of_properties) to used in the proposed Wikidata schema to describe research expeditions and give guidance on how those properties may be used in practice. This wiki content will be modified, improved and extended over time. 
 
-## 1. What is a "[research expedition](https://www.wikidata.org/entity/Q366301)"?
+## What is a "[research expedition](https://www.wikidata.org/entity/Q366301)"?
 An expedition stands alone from ongoing collections<br>
 An expedition has a research aim (*but the aim may not be the only reason for the expedition)<br>
 An expedition travels somewhere<br>
@@ -13,7 +13,7 @@ Have a running set of collection (field) numbers<br>
 Have a one or more specific collecting site or locality<br>
 Have one or more people on the expedition or use collecting teams<br>
 
-## Minimum recommended properties for a research expedition item
+## Minimum recommended properties
 
 | Property ID  | Property Label | Example expedition|
 | ------------- | ------------- | ------------ |
