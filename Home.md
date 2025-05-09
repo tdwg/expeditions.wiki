@@ -13,7 +13,7 @@ Have a running set of collection (field) numbers<br>
 Have a one or more specific collecting site or locality<br>
 Have one or more people on the expedition or use collecting teams<br>
 
-## 2. Minimum recommended properties for a research expedition item
+## Minimum recommended properties for a research expedition item
 
 | Property ID  | Property Label | Example expedition|
 | ------------- | ------------- | ------------ |
@@ -28,7 +28,7 @@ Have one or more people on the expedition or use collecting teams<br>
 | [P485](http://www.wikidata.org/entity/P485) | archives at |[Q1586167](https://www.wikidata.org/entity/Q1586167) |
 
 
-## 3. Full Wikidata schema for research expeditions
+## Full Wikidata schema for research expeditions
 See [this google doc](https://docs.google.com/document/d/1viWArNFnYIKC6Au8mqDQo7gGwNk1tCCxadgoQERSJN8/edit?usp=sharing).
 
 ## Site Map
