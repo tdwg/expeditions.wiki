@@ -32,6 +32,6 @@ Have one or more people on the expedition or use collecting teams<br>
 See [this google doc](https://docs.google.com/document/d/1viWArNFnYIKC6Au8mqDQo7gGwNk1tCCxadgoQERSJN8/edit?usp=sharing).
 
 ## Site Map
-
-
+[1. Research expeditions](https://github.com/tdwg/expeditions/wiki/Home/)<br>
+[2.1 Label, description and "also known as" for research expedition items](https://github.com/tdwg/expeditions/wiki/2.1-Label,-description-and-%E2%80%9Calso-known-as%E2%80%9D-list-for-research-expedition-items)
 
