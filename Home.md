@@ -18,8 +18,8 @@ Have one or more people on the expedition or use collecting teams<br>
 | Property ID  | Property Label | Example expedition|
 | ------------- | ------------- | ------------ |
 | [P31](http://www.wikidata.org/entity/P31)  | instance of  | [Q4558719](https://www.wikidata.org/entity/Q4558719) |
-| [P495](http://www.wikidata.org/entity/P495)  | country of origin  | [Q122705442](https://www.wikidata.org/entity/Q122705442) |
-| [P17](http://www.wikidata.org/entity/P17) | country |[Q2305](https://www.wikidata.org/entity/Q2305) |
+| [P495](http://www.wikidata.org/entity/P495)  | country of origin  | [Q124828187](http://www.wikidata.org/entity/Q124828187)|
+| [P17](https://www.wikidata.org/entity/P17) | country | [Q122705442](https://www.wikidata.org/entity/Q122705442) |
 | [P276](http://www.wikidata.org/entity/P276) | location |[Q122705442](https://www.wikidata.org/entity/Q122705442)
 | [P580](http://www.wikidata.org/entity/P580) | start time |[Q2305](https://www.wikidata.org/entity/Q2305) |
 | [P582](http://www.wikidata.org/entity/P582) | end time |[Q2328](https://www.wikidata.org/entity/Q2328)
@@ -39,8 +39,8 @@ Have one or more people on the expedition or use collecting teams<br>
 | [P156](https://www.wikidata.org/entity/P156) | followed by | [Q919430](https://www.wikidata.org/entity/Q919430) |
 | [P1705](https://www.wikidata.org/entity/P1795) | native label | [Q1586167](https://www.wikidata.org/entity/Q1586167) |
 | [P1813](https://www.wikidata.org/entity/P1813) | short name | [Q918793](https://www.wikidata.org/entity/Q918793) |
-| [P495](https://www.wikidata.org/entity/P495) | country of origin | [Q122705442](https://www.wikidata.org/entity/Q122705442) |
-| [P17](https://www.wikidata.org/entity/P17) | country | [Q2305](https://www.wikidata.org/entity/Q2305) |
+| [P495](http://www.wikidata.org/entity/P495)  | country of origin  | [Q124828187](http://www.wikidata.org/entity/Q124828187)|
+| [P17](https://www.wikidata.org/entity/P17) | country | [Q122705442](https://www.wikidata.org/entity/Q122705442) |
 | [P276](https://www.wikidata.org/entity/P276) | location | [Q122705442](https://www.wikidata.org/entity/Q122705442) |
 | [P1427](https://www.wikidata.org/entity/P1427) | start point | [Q119129](https://www.wikidata.org/entity/Q119129) |
 | [P2825](https://www.wikidata.org/entity/P2825) | via | [Q119129](https://www.wikidata.org/entity/Q119129) |
@@ -77,4 +77,5 @@ Have one or more people on the expedition or use collecting teams<br>
 [1. Research expeditions](https://github.com/tdwg/expeditions/wiki/Home/)<br>
 [2.1 Label, description and "also known as" for research expedition items](https://github.com/tdwg/expeditions/wiki/2.1-Label,-description-and-%E2%80%9Calso-known-as%E2%80%9D-list-for-research-expedition-items)<br>
 [2.2 Instance of (P31)](https://github.com/tdwg/expeditions/wiki/2.2-Instance-of-(P31))<br>
-[2.3 Country of origin (P495)](https://github.com/tdwg/expeditions/wiki/2.3-Country-of-Origin-P495)
+[2.3 Country of origin (P495)](https://github.com/tdwg/expeditions/wiki/2.3-Country-of-Origin-(P495))<br>
+[2.4 Country (P17)](https://github.com/tdwg/expeditions/wiki/2.4-Country-(P17))<br>
