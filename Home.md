@@ -29,7 +29,21 @@ Have one or more people on the expedition or use collecting teams<br>
 
 
 ## Full Wikidata schema for research expeditions
+| Property ID  | Property Label | Example expedition|
+| ------------- | ------------- | ------------ |
+| [P31](http://www.wikidata.org/entity/P31)  | instance of  | [Q4558719](https://www.wikidata.org/entity/Q4558719) |
+| [P15](http://www.wikidata.org/entity/P15) |route map |[Q2305](https://www.wikidata.org/entity/Q2305) |
+| [P242](http://www.wikidata.org/entity/P242) | locator map image | [Q113493980](https://www.wikidata.org/entity/Q113493980) |
+| [P18](http://www.wikidata.org/entity/P18) |image | [Q2305](https://www.wikidata.org/entity/Q2305) |
+|
+
+
+
+[image](https://www.wikidata.org/wiki/Property:P18)	[Q2305](https://www.wikidata.org/wiki/Q2305)
+
 See [this google doc](https://docs.google.com/document/d/1viWArNFnYIKC6Au8mqDQo7gGwNk1tCCxadgoQERSJN8/edit?usp=sharing).
+
+
 
 ## Site Map
 [1. Research expeditions](https://github.com/tdwg/expeditions/wiki/Home/)<br>
