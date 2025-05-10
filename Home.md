@@ -79,3 +79,4 @@ Have one or more people on the expedition or use collecting teams<br>
 [2.2 Instance of (P31)](https://github.com/tdwg/expeditions/wiki/2.2-Instance-of-(P31))<br>
 [2.3 Country of origin (P495)](https://github.com/tdwg/expeditions/wiki/2.3-Country-of-Origin-(P495))<br>
 [2.4 Country (P17)](https://github.com/tdwg/expeditions/wiki/2.4-Country-(P17))<br>
+[2.5 Location (P276 )](https://github.com/tdwg/expeditions/wiki/2.5-Location-(P276))
