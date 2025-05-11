@@ -33,7 +33,7 @@ Have one or more people on the expedition or use collecting teams<br>
 | ------------- | ------------- | ------------ |
 | [P31](http://www.wikidata.org/entity/P31)  | instance of  | [Q4558719](https://www.wikidata.org/entity/Q4558719) |
 | [P15](http://www.wikidata.org/entity/P15) |route map |[Q2305](https://www.wikidata.org/entity/Q2305) |
-| [P242](http://www.wikidata.org/entity/P242) | locator map image | [Q113493980](https://www.wikidata.org/entity/Q113493980) |
+| [P242](http://www.wikidata.org/entity/P242) | locator map image | [Q505802](https://www.wikidata.org/entity/Q505802) |
 | [P18](http://www.wikidata.org/entity/P18) |image | [Q2305](https://www.wikidata.org/entity/Q2305) |
 | [P155](https://www.wikidata.org/entity/P155) | follows | [Q233260](https://www.wikidata.org/entity/Q233260) |
 | [P156](https://www.wikidata.org/entity/P156) | followed by | [Q919430](https://www.wikidata.org/entity/Q919430) |
@@ -85,3 +85,5 @@ Have one or more people on the expedition or use collecting teams<br>
 [2.8 Participant (P710)](https://github.com/tdwg/expeditions/wiki/2.8-Participant-(P710))<br>
 [2.9 Collection items at (P11146)](https://github.com/tdwg/expeditions/wiki/2.9-Collection-items-at-(P11146))<br>
 [2.10 Archives at (P485)](https://github.com/tdwg/expeditions/wiki/2.10-Archives-at-(P485))<br>
+[2.11 Route map (P15)](https://github.com/tdwg/expeditions/wiki/2.11-Route-map-(P15))
+[2.12 Locator map image (P242)](https://github.com/tdwg/expeditions/wiki/2.12-Locator-map-image-(P242))
