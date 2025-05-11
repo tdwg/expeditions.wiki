@@ -35,8 +35,8 @@ Have one or more people on the expedition or use collecting teams<br>
 | [P15](http://www.wikidata.org/entity/P15) |route map |[Q2305](https://www.wikidata.org/entity/Q2305) |
 | [P242](http://www.wikidata.org/entity/P242) | locator map image | [Q505802](https://www.wikidata.org/entity/Q505802) |
 | [P18](http://www.wikidata.org/entity/P18) |image | [Q2305](https://www.wikidata.org/entity/Q2305) |
-| [P155](https://www.wikidata.org/entity/P155) | follows | [Q233260](https://www.wikidata.org/entity/Q233260) |
-| [P156](https://www.wikidata.org/entity/P156) | followed by | [Q919430](https://www.wikidata.org/entity/Q919430) |
+| [P155](https://www.wikidata.org/entity/P155) | follows | [Q124738479](https://www.wikidata.org/entity/Q124738479) |
+| [P156](https://www.wikidata.org/entity/P156) | followed by | [Q124738479](https://www.wikidata.org/entity/Q124738479) |
 | [P1705](https://www.wikidata.org/entity/P1795) | native label | [Q1586167](https://www.wikidata.org/entity/Q1586167) |
 | [P1813](https://www.wikidata.org/entity/P1813) | short name | [Q918793](https://www.wikidata.org/entity/Q918793) |
 | [P495](http://www.wikidata.org/entity/P495)  | country of origin  | [Q124828187](http://www.wikidata.org/entity/Q124828187)|
@@ -87,3 +87,5 @@ Have one or more people on the expedition or use collecting teams<br>
 [2.10 Archives at (P485)](https://github.com/tdwg/expeditions/wiki/2.10-Archives-at-(P485))<br>
 [2.11 Route map (P15)](https://github.com/tdwg/expeditions/wiki/2.11-Route-map-(P15))<br>
 [2.12 Locator map image (P242)](https://github.com/tdwg/expeditions/wiki/2.12-Locator-map-image-(P242))<br>
+[2.13 Image (P18)](https://github.com/tdwg/expeditions/wiki/2.13-Image-(P18))<br>
+[2.14 Follows (P155)](https://github.com/tdwg/expeditions/wiki/2.14-Follows-(P155))<br>
