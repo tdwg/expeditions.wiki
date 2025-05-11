@@ -12,3 +12,5 @@
 [2.11 Route map](https://github.com/tdwg/expeditions/wiki/2.11-Route-map-(P15))<br>
 [2.11 Route map (P15)](https://github.com/tdwg/expeditions/wiki/2.11-Route-map-(P15))<br>
 [2.12 Locator map image (P242)](https://github.com/tdwg/expeditions/wiki/2.12-Locator-map-image-(P242))<br>
+[2.13 Image (P18)](https://github.com/tdwg/expeditions/wiki/2.13-Image-(P18))<br>
+[2.14 Follows (P155)](https://github.com/tdwg/expeditions/wiki/2.14-Follows-(P155))<br>
