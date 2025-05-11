@@ -10,3 +10,5 @@
 [2.9 Collection items at (P11146)](https://github.com/tdwg/expeditions/wiki/2.9-Collection-items-at-(P11146))<br>
 [2.10 Archives at (P485)](https://github.com/tdwg/expeditions/wiki/2.10-Archives-at-(P485))<br>
 [2.11 Route map](https://github.com/tdwg/expeditions/wiki/2.11-Route-map-(P15))<br>
+[2.11 Route map (P15)](https://github.com/tdwg/expeditions/wiki/2.11-Route-map-(P15))<br>
+[2.12 Locator map image (P242)](https://github.com/tdwg/expeditions/wiki/2.12-Locator-map-image-(P242))<br>
