@@ -1,4 +1,4 @@
-[1. Research expeditions](https://github.com/tdwg/expeditions/wiki/Home/)<br>
+[1. Home](https://github.com/tdwg/expeditions/wiki/Home/)<br>
 [2.1 Label, description and "also known as" for research expedition items](https://github.com/tdwg/expeditions/wiki/2.1-Label,-description-and-%E2%80%9Calso-known-as%E2%80%9D-list-for-research-expedition-items)<br>
 [2.2 Instance of (P31)](https://github.com/tdwg/expeditions/wiki/2.2-Instance-of-(P31))<br>
 [2.3 Country of origin (P495)](https://github.com/tdwg/expeditions/wiki/2.3-Country-of-Origin-(P495))<br>
