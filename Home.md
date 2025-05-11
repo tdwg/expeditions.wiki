@@ -81,3 +81,4 @@ Have one or more people on the expedition or use collecting teams<br>
 [2.4 Country (P17)](https://github.com/tdwg/expeditions/wiki/2.4-Country-(P17))<br>
 [2.5 Location (P276 )](https://github.com/tdwg/expeditions/wiki/2.5-Location-(P276))<br>
 [2.6 Start time (P580)](https://github.com/tdwg/expeditions/wiki/2.6-Start-time-(P580))<br>
+[2.7 End time (P582)](https://github.com/tdwg/expeditions/wiki/2.7-End-time-(P582))
