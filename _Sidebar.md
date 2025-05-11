@@ -1,0 +1,11 @@
+[1. Research expeditions](https://github.com/tdwg/expeditions/wiki/Home/)<br>
+[2.1 Label, description and "also known as" for research expedition items](https://github.com/tdwg/expeditions/wiki/2.1-Label,-description-and-%E2%80%9Calso-known-as%E2%80%9D-list-for-research-expedition-items)<br>
+[2.2 Instance of (P31)](https://github.com/tdwg/expeditions/wiki/2.2-Instance-of-(P31))<br>
+[2.3 Country of origin (P495)](https://github.com/tdwg/expeditions/wiki/2.3-Country-of-Origin-(P495))<br>
+[2.4 Country (P17)](https://github.com/tdwg/expeditions/wiki/2.4-Country-(P17))<br>
+[2.5 Location (P276 )](https://github.com/tdwg/expeditions/wiki/2.5-Location-(P276))<br>
+[2.6 Start time (P580)](https://github.com/tdwg/expeditions/wiki/2.6-Start-time-(P580))<br>
+[2.7 End time (P582)](https://github.com/tdwg/expeditions/wiki/2.7-End-time-(P582))<br>
+[2.8 Participant (P710)](https://github.com/tdwg/expeditions/wiki/2.8-Participant-(P710))<br>
+[2.9 Collection items at (P11146)](https://github.com/tdwg/expeditions/wiki/2.9-Collection-items-at-(P11146))<br>
+[2.10 Archives at (P485)](https://github.com/tdwg/expeditions/wiki/2.10-Archives-at-(P485))<br>
