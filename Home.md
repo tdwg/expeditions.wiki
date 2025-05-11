@@ -83,4 +83,5 @@ Have one or more people on the expedition or use collecting teams<br>
 [2.6 Start time (P580)](https://github.com/tdwg/expeditions/wiki/2.6-Start-time-(P580))<br>
 [2.7 End time (P582)](https://github.com/tdwg/expeditions/wiki/2.7-End-time-(P582))<br>
 [2.8 Participant (P710)](https://github.com/tdwg/expeditions/wiki/2.8-Participant-(P710))<br>
-[2.9 Collection items at (P11146)](https://github.com/tdwg/expeditions/wiki/2.9-Collection-items-at-(P11146))
+[2.9 Collection items at (P11146)](https://github.com/tdwg/expeditions/wiki/2.9-Collection-items-at-(P11146))<br>
+[2.10 Archives at (P485)](https://github.com/tdwg/expeditions/wiki/2.10-Archives-at-(P485))<br>
