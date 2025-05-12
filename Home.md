@@ -90,3 +90,5 @@ Have one or more people on the expedition or use collecting teams<br>
 [2.13 Image (P18)](https://github.com/tdwg/expeditions/wiki/2.13-Image-(P18))<br>
 [2.14 Follows (P155)](https://github.com/tdwg/expeditions/wiki/2.14-Follows-(P155))<br>
 [2.15 Follows by (P156)](https://github.com/tdwg/expeditions/wiki/2.15-Followed-by-(P156))<br>
+[2.16 Native label (P1705)](https://github.com/tdwg/expeditions/wiki/2.16-Native-label-(P1705))<br>
+[2.17 Short name (P1813) ](https://github.com/tdwg/expeditions/wiki/2.17-Short-name-(P1813))<br>
