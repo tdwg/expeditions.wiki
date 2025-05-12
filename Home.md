@@ -60,12 +60,12 @@ Have one or more people on the expedition or use collecting teams<br>
 | [P3342](https://www.wikidata.org/entity/P3342) | significant person | [Q1688349](https://www.wikidata.org/entity/Q1688349) |
 | [P1132](https://www.wikidata.org/entity/P1132) | number of participants | [Q1162294](https://www.wikidata.org/entity/Q1162294) |
 | [P1120](https://www.wikidata.org/entity/P1120) | number of deaths | [Q261538](https://www.wikidata.org/entity/Q261538) |
-| [P664](https://www.wikidata.org/entity/Property:P664) | organizer | [Q98118933](https://www.wikidata.org/entity/Q98118933) |
+| [P664](https://www.wikidata.org/entity/P664) | organizer | [Q98118933](https://www.wikidata.org/entity/Q98118933) |
 | [P859](https://www.wikidata.org/entity/P859) | sponsor | [Q261538](https://www.wikidata.org/entity/Q261538) |
 | [P8324](https://www.wikidata.org/entity/P8324) | funder | [Q1586167](https://www.wikidata.org/entity/Q1586167) |	
-| [P1416](https://www.wikidata.org/entity/Property:P1416) | affiliation | [Q67436630](https://www.wikidata.org/entity/Q67436630) |
-| [P11146](https://www.wikidata.org/entity/Property:P11146) | collection items at | [Q1586167](https://www.wikidata.org/entity/Q1586167) |
-| [P485](https://www.wikidata.org/entity/Property:P485) | archives at | [Q1586167](https://www.wikidata.org/entity/Q1586167) |
+| [P1416](https://www.wikidata.org/entity/P1416) | affiliation | [Q67436630](https://www.wikidata.org/entity/Q67436630) |
+| [P11146](https://www.wikidata.org/entity/P11146) | collection items at | [Q1586167](https://www.wikidata.org/entity/Q1586167) |
+| [P485](https://www.wikidata.org/entity/P485) | archives at | [Q1586167](https://www.wikidata.org/entity/Q1586167) |
 | [P1299](https://www.wikidata.org/entity/P1299) | depicted by | [Q2670112](https://www.wikidata.org/entity/Q2670112) |
 | [P1343](https://www.wikidata.org/entity/P1343) | described by source | [Q1383393](https://www.wikidata.org/entity/Q1383393) |
 | [P973](https://www.wikidata.org/entity/P973) | described at URL | [Q1586167](https://www.wikidata.org/entity/Q1586167) |
