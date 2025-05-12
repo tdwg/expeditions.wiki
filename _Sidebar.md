@@ -27,3 +27,4 @@
 [2.26 Vessel (P1876)](https://github.com/tdwg/expeditions/wiki/2.26-Vessel-(P1876))<br>
 [2.27 Uses (P2283)](https://github.com/tdwg/expeditions/wiki/2.27-Uses-(P2283))<br>
 [2.28 Named after (P138)](https://github.com/tdwg/expeditions/wiki/2.27-Named-after-(P138))<br>
+[2.29 Significant event (P793)](https://github.com/tdwg/expeditions/wiki/2.29-Significant-event-(P793))<br>
