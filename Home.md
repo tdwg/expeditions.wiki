@@ -102,4 +102,4 @@ Have one or more people on the expedition or use collecting teams<br>
 [2.25 Director/manager (P1037)](https://github.com/tdwg/expeditions/wiki/2.25-Director-manager-(P1037))<br>
 [2.26 Vessel (P1876)](https://github.com/tdwg/expeditions/wiki/2.26-Vessel-(P1876))<br>
 [2.27 Uses (P2283)](https://github.com/tdwg/expeditions/wiki/2.27-Uses-(P2283))<br>
-[2.28 Named after (P138)](https://github.com/tdwg/expeditions/wiki/2.27-Named-after-(P138))
+[2.28 Named after (P138)](https://github.com/tdwg/expeditions/wiki/2.27-Named-after-(P138))<br>
