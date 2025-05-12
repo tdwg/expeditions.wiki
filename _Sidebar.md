@@ -17,3 +17,4 @@
 [2.15 Follows by (P156)](https://github.com/tdwg/expeditions/wiki/2.15-Followed-by-(P156))<br>
 [2.16 Native label (P1705)](https://github.com/tdwg/expeditions/wiki/2.16-Native-label-(P1705))<br>
 [2.17 Short name (P1813) ](https://github.com/tdwg/expeditions/wiki/2.17-Short-name-(P1813))<br>
+[2.18 Start point (P1427)](https://github.com/tdwg/expeditions/wiki/2.18-Start-point-(P1427))<br>
