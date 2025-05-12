@@ -96,3 +96,4 @@ Have one or more people on the expedition or use collecting teams<br>
 [2.19 Via (P2825)](https://github.com/tdwg/expeditions/wiki/2.19-Via-(P2825))<br>
 [2.20 Destination point (P1444)](https://github.com/tdwg/expeditions/wiki/2.20-Destination-point-(P1444))<br>
 [2.21 Work location](https://github.com/tdwg/expeditions/wiki/2.21-Work-location-(P937))<br>
+[2.22 Has goal (P3712)](https://github.com/tdwg/expeditions/wiki/2.22-Has-goal-(P3712))<br>
