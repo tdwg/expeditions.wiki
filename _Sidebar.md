@@ -23,3 +23,4 @@
 [2.22 Has goal (P3712)](https://github.com/tdwg/expeditions/wiki/2.22-Has-goal-(P3712))<br>
 [2.23 Field of work (P101)](https://github.com/tdwg/expeditions/wiki/2.23-Field-of-work-(P101))<br>
 [2.24 Commanded by (P4791)](https://github.com/tdwg/expeditions/wiki/2.24-Commanded-by-(P4791))<br> 
+[2.25 Director/manager (P1037)](https://github.com/tdwg/expeditions/wiki/2.25-Director-manager-(P1037))<br>
