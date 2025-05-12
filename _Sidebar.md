@@ -19,3 +19,4 @@
 [2.17 Short name (P1813) ](https://github.com/tdwg/expeditions/wiki/2.17-Short-name-(P1813))<br>
 [2.18 Start point (P1427)](https://github.com/tdwg/expeditions/wiki/2.18-Start-point-(P1427))<br>
 [2.19 Via (P2825)](https://github.com/tdwg/expeditions/wiki/2.19-Via-(P2825))<br>
+[2.20 Destination point (P1444)](https://github.com/tdwg/expeditions/wiki/2.20-Destination-point-(P1444))<br>
