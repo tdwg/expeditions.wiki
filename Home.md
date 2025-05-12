@@ -110,3 +110,4 @@ Have one or more people on the expedition or use collecting teams<br>
 [2.33 Organizer (P664)](https://github.com/tdwg/expeditions/wiki/2.33-Organizer-(P664))<br> 
 [2.34 Sponsor (P859)](https://github.com/tdwg/expeditions/wiki/2.34-Sponsor-(P859))<br>
 [2.35 Funder (P8324)](https://github.com/tdwg/expeditions/wiki/2.35-Funder-(P8324))<br>
+[2.36 Affiliation (P1416)](https://github.com/tdwg/expeditions/wiki/2.36-Affiliation-(P1416))<br>
