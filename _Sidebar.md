@@ -21,3 +21,4 @@
 [2.20 Destination point (P1444)](https://github.com/tdwg/expeditions/wiki/2.20-Destination-point-(P1444))<br>
 [2.21 Work location (P937)](https://github.com/tdwg/expeditions/wiki/2.21-Work-location-(P937))<br>
 [2.22 Has goal (P3712)](https://github.com/tdwg/expeditions/wiki/2.22-Has-goal-(P3712))<br>
+[2.23 Field of work (P101)](https://github.com/tdwg/expeditions/wiki/2.23-Field-of-work-(P101))<br>
