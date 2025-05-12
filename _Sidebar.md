@@ -30,3 +30,4 @@
 [2.29 Significant event (P793)](https://github.com/tdwg/expeditions/wiki/2.29-Significant-event-(P793))<br>
 [2.30 Significant person (P3342)](https://github.com/tdwg/expeditions/wiki/2.30-Significant-person-(P3342))<br>
 [2.31 Number of participants (P1132)](https://github.com/tdwg/expeditions/wiki/2.31-Number-of-participants-(P1132))<br>
+[2.32 Number of deaths (P1120)](https://github.com/tdwg/expeditions/wiki/2.32-Number-of-deaths-(P1120))<br>
