@@ -32,3 +32,4 @@
 [2.31 Number of participants (P1132)](https://github.com/tdwg/expeditions/wiki/2.31-Number-of-participants-(P1132))<br>
 [2.32 Number of deaths (P1120)](https://github.com/tdwg/expeditions/wiki/2.32-Number-of-deaths-(P1120))<br>
 [2.33 Organizer (P664)](https://github.com/tdwg/expeditions/wiki/2.33-Organizer-(P664))<br> 
+[2.34 Sponsor (P859)](https://github.com/tdwg/expeditions/wiki/2.34-Sponsor-(P859))<br>
