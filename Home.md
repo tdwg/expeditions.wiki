@@ -116,3 +116,4 @@ Have one or more people on the expedition or use collecting teams<br>
 [2.39 Described at URL (P973)](https://github.com/tdwg/expeditions/wiki/2.39-Described-at-URL-(P973))<br>
 [2.40 End cause (P1534)](https://github.com/tdwg/expeditions/wiki/2.40-End-cause-(P1534))<br>
 [2.41 On focus list of Wikimedia Project (P5008)](https://github.com/tdwg/expeditions/wiki/2.41-On-focus-list-of-Wikimedia-Project-(P5008))<br>
+[2.42 Commons category (P373)](https://github.com/tdwg/expeditions/wiki/2.42-Commons-category-(P373))<br>
