@@ -39,3 +39,4 @@
 [2.38 Described by source (P1343)](https://github.com/tdwg/expeditions/wiki/2.38-Described-by-source-(P1343))<br>
 [2.39 Described at URL (P973)](https://github.com/tdwg/expeditions/wiki/2.39-Described-at-URL-(P973))<br>
 [2.40 End cause (P1534)](https://github.com/tdwg/expeditions/wiki/2.40-End-cause-(P1534))<br>
+[2.41 On focus list of Wikimedia Project (P5008)](https://github.com/tdwg/expeditions/wiki/2.41-On-focus-list-of-Wikimedia-Project-(P5008))<br>
