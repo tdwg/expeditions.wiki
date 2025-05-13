@@ -113,3 +113,4 @@ Have one or more people on the expedition or use collecting teams<br>
 [2.36 Affiliation (P1416)](https://github.com/tdwg/expeditions/wiki/2.36-Affiliation-(P1416))<br>
 [2.37 Depicted by (P1299)](https://github.com/tdwg/expeditions/wiki/2.37-Depicted-by-(P1299))<br>
 [2.38 Described by source (P1343)](https://github.com/tdwg/expeditions/wiki/2.38-Described-by-source-(P1343))<br>
+[2.39 Described at URL (P973)](https://github.com/tdwg/expeditions/wiki/2.39-Described-at-URL-(P973))<br>
