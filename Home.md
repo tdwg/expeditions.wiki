@@ -73,6 +73,15 @@ Have one or more people on the expedition or use collecting teams<br>
 | [P5008](https://www.wikidata.org/entity/P5008) | on focus list of Wikimedia Project | [Q1586167](https://www.wikidata.org/entity/Q1586167) |
 | [P373](https://www.wikidata.org/entity/P373) | Commons Category | [Q60609222](https://www.wikidata.org/entity/Q60609222) |						
 
+##Examples of research expedition Wikidata items
+[Harriman Alaska Expedition](https://www.wikidata.org/entity/Q1586167)<br> 
+[Cockerell-Mackie-Ogilvie Expedition](https://www.wikidata.org/entity/Q105536041)<br> 
+[1907 Sub-Antarctic Islands Scientific Expedition](https://www.wikidata.org/entity/Q4558719)<br> 
+[Southwest Pacific Expedition 2017 ](https://www.wikidata.org/entity/Q121867527)<br> 
+[Ruwenzori Expedition 1952](https://www.wikidata.org/entity/Q122705442)<br> 
+[Tristan da Cunha Expedition 1937-1938](https://www.wikidata.org/entity/Q12007460)<br> 
+[Siboga Expedition 1899-1900 (work in progress)](https://www.wikidata.org/entity/Q4201627)<br> 
+
 ## Site Map
 [1. Research expeditions](https://github.com/tdwg/expeditions/wiki/Home/)<br>
 [2.1 Label, description and "also known as" for research expedition items](https://github.com/tdwg/expeditions/wiki/2.1-Label,-description-and-%E2%80%9Calso-known-as%E2%80%9D-list-for-research-expedition-items)<br>
