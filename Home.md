@@ -73,7 +73,7 @@ Have one or more people on the expedition or use collecting teams<br>
 | [P5008](https://www.wikidata.org/entity/P5008) | on focus list of Wikimedia Project | [Q1586167](https://www.wikidata.org/entity/Q1586167) |
 | [P373](https://www.wikidata.org/entity/P373) | Commons Category | [Q60609222](https://www.wikidata.org/entity/Q60609222) |						
 
-##Examples of research expedition Wikidata items
+## Examples of research expedition Wikidata items
 [Harriman Alaska Expedition](https://www.wikidata.org/entity/Q1586167)<br> 
 [Cockerell-Mackie-Ogilvie Expedition](https://www.wikidata.org/entity/Q105536041)<br> 
 [1907 Sub-Antarctic Islands Scientific Expedition](https://www.wikidata.org/entity/Q4558719)<br> 
